@@ -1,3 +1,3 @@
-# DFW new homes preview
+# DFW new homes
 
-Preview only. noindex. Travis Pugh, Broker | TX Lic #463159-B
+Travis Pugh, Broker | TX Lic #463159-B

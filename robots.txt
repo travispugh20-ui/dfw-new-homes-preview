@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://travispugh20-ui.github.io/dfw-new-homes-preview/sitemap.xml

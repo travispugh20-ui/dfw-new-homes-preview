@@ -473,8 +473,7 @@
     }
     @media (min-width: 800px) { .hero-card { order: 2; } }
   
-/* ---- preview additions ---- */
-.preview-banner{background:#2B2B2B;color:#F7F3EC;text-align:center;font-size:.85rem;padding:.4rem .75rem;font-weight:600}
+/* ---- site additions ---- */
 .welcome{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(1.15rem,2.6vw,1.5rem);color:var(--orange-dark);margin:0 0 .5rem}
 .back{display:inline-block;margin:.9rem 0 0;font-weight:700}
 .hero-photo-wide{margin:0;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9}
