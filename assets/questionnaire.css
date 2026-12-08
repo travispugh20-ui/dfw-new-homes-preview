@@ -1,0 +1,54 @@
+/* Get started questionnaire. Loaded only on the get-started page. */
+.qwrap{width:min(760px,calc(100% - 2.5rem));margin:0 auto;padding:2rem 0 3rem}
+.qwrap h1{font-family:Fraunces,Georgia,serif;font-size:clamp(1.8rem,4vw,2.4rem);line-height:1.15;margin:0 0 .5rem}
+.qwrap .qintro{color:var(--muted);margin:0 0 1.5rem}
+.qwrap fieldset.qsec{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.25rem 1.3rem;margin:0 0 1.4rem;min-width:0}
+.qwrap fieldset.qsec>legend{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:1.3rem;color:var(--orange-dark);padding:0 .5rem}
+.q{margin:1.1rem 0 0;border:0;padding:0;min-width:0}
+.q>label,.q>legend,.q .qlabel{display:block;font-weight:700;font-size:1.05rem;line-height:1.35;margin:0 0 .35rem;padding:0}
+.q .num{color:var(--orange-dark);margin-right:.25rem}
+.q .req{color:var(--orange-dark)}
+.q input[type=text],.q input[type=tel],.q input[type=email],.q textarea{width:100%;font:inherit;color:var(--charcoal);background:#fff;border:1px solid #b9ae9c;border-radius:var(--radius);padding:.7rem .8rem;min-height:48px}
+.q textarea{min-height:6.5rem;resize:vertical}
+.q .row2{display:grid;gap:.7rem;grid-template-columns:1fr}
+@media(min-width:620px){.q .row2{grid-template-columns:1fr 1fr}}
+.q .row2 label{font-weight:600;font-size:.95rem;display:block;margin-bottom:.2rem}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem .6rem}
+.opt{display:flex;align-items:center;gap:.55rem;background:#fff;border:1px solid #b9ae9c;border-radius:var(--radius);padding:.55rem .85rem;min-height:48px;cursor:pointer;font-weight:400}
+.opt input{width:1.25rem;height:1.25rem;accent-color:var(--orange);flex:none;margin:0}
+.q .help{font-size:.9rem;color:var(--muted);margin:.35rem 0 0}
+.q .sub{margin-top:.6rem}
+.consent-box{display:flex;gap:.7rem;align-items:flex-start;background:#F3E3D4;border:1px solid var(--orange);border-radius:var(--radius);padding:.85rem .95rem}
+.consent-box input{width:1.4rem;height:1.4rem;accent-color:var(--orange);flex:none;margin:.15rem 0 0}
+.consent-box span{font-weight:400;line-height:1.45}
+.qerr{color:#a1260e;font-weight:600;font-size:.92rem;margin:.35rem 0 0}
+.q.invalid input[type=text],.q.invalid input[type=tel],.q.invalid input[type=email],.q.invalid textarea,.q.invalid .opt{border-color:#a1260e}
+.qsubmit{display:block;width:100%;font:inherit;font-weight:700;font-size:1.2rem;background:var(--orange);color:#fff;border:0;border-radius:var(--radius);padding:1rem 1.4rem;min-height:56px;cursor:pointer}
+.qsubmit:hover{background:var(--orange-dark)}
+.qsubmit[disabled]{opacity:.6;cursor:wait}
+.qnote{font-size:.92rem;color:var(--muted);margin:.8rem 0 0}
+.qstatus{margin:1rem 0 0;padding:1rem 1.1rem;border-radius:var(--radius);display:none}
+.qstatus.ok{display:block;background:#E5F0E1;border:1px solid #6d9a5f}
+.qstatus.bad{display:block;background:#F8E1DC;border:1px solid #a1260e}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+body.qbody{padding-bottom:0}
+@media(max-width:700px){body.qbody{padding-bottom:5.25rem}}
+
+.qwrap .back{white-space:nowrap;font-size:.95rem}
+.q>label.consent-box{display:flex;font-weight:400;font-size:1rem;margin:0}
+.opt{font-size:1rem}
+/* two-step flow */
+.stepper{list-style:none;display:flex;gap:.5rem;margin:0 0 1.2rem;padding:0}
+.stepper li{flex:1;text-align:center;padding:.55rem .4rem;border:1px solid var(--line);border-radius:var(--radius);background:var(--cream-deep);color:var(--muted);font-weight:600;font-size:.95rem}
+.stepper li.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.steph{font-family:Fraunces,Georgia,serif;font-size:1.35rem;margin:0 0 .8rem;color:var(--charcoal)}
+.steph:focus{outline:none}
+.step[hidden],[hidden]{display:none!important}
+.q select,.q input[type=date]{width:100%;font:inherit;color:var(--charcoal);background:#fff;border:1px solid #b9ae9c;border-radius:var(--radius);padding:.7rem .8rem;min-height:48px}
+.q.invalid select,.q.invalid input[type=date]{border-color:#a1260e}
+.navrow{display:flex;gap:.7rem;flex-wrap:wrap}
+.navrow .qsubmit{flex:2 1 14rem}
+.qback{flex:1 1 9rem;font:inherit;font-weight:700;background:transparent;color:var(--charcoal);border:2px solid var(--charcoal);border-radius:var(--radius);padding:1rem 1.2rem;min-height:56px;cursor:pointer}
+.q.na{opacity:.5}
+.opt.notsure{display:inline-flex;margin-top:.5rem}
+.q input:disabled{background:#eee}

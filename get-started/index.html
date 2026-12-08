@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book a Tour | Travis Pugh, Broker</title>
+<meta name="description" content="Request a tour with Travis Pugh, Broker, and answer a short questionnaire so he can get ready for you.">
+<link rel="icon" href="../assets/tp_broker_logo.png" type="image/png">
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/questionnaire.css">
+</head>
+<body class="qbody">
+<header class="site"><div class="inner">
+<img class="logo" src="../assets/tp_broker_logo.png" width="56" height="56" alt="Travis Pugh, Broker monogram">
+<div class="id"><div class="name">Travis Pugh, Broker</div><div class="lic">TX Lic #463159-B</div></div>
+<a class="back" style="margin-left:auto" href="../">All communities</a></div></header>
+<main class="qwrap">
+<h1>Book a tour with Travis</h1>
+<p class="qintro">The builder is represented. Shouldn’t you be? Book online in two quick steps: a tour request, then a short questionnaire. Prefer to talk? Call <a href="tel:+19454034434"><strong>(945) 403-4434</strong></a> to book by phone.</p>
+<noscript><p class="qstatus bad" style="display:block">This form needs JavaScript. Please call Travis at <a href="tel:+19454034434">(945) 403-4434</a> to book.</p></noscript>
+<form id="qform" novalidate autocomplete="on">
+<ol class="stepper" aria-label="Progress"><li id="sp1" class="on" aria-current="step">1. Tour request</li><li id="sp2">2. Questionnaire</li></ol>
+<section id="step1" class="step" aria-labelledby="s1h">
+<h2 class="steph" id="s1h">Step 1 of 2: Tour request</h2>
+<fieldset class="qsec"><legend>Book a tour</legend>
+<div class="q" id="t_community"><label for="f-community">Which community? <span class="req" aria-hidden="true">*</span></label>
+<select id="f-community" name="community"><option value="">Choose one</option>
+<option>HistoryMaker Homes, Devonshire (Forney)</option><option>Meritage Homes, Parks at Foster Crossing (Anna)</option>
+<option>Meritage Homes, Trails at Cottonwood Creek (Rowlett)</option><option>Not sure yet</option></select></div>
+<div class="q" id="t_day"><label for="f-day">Pick a day <span class="req" aria-hidden="true">*</span></label><input type="date" id="f-day" name="day"></div>
+<div class="q" id="t_time"><label for="f-time">Pick a time <span class="req" aria-hidden="true">*</span></label>
+<select id="f-time" name="time"><option value="">Choose one</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+<p class="help">Travis will confirm the exact time. Nothing is booked until he confirms.</p></div>
+<fieldset class="q" id="t_tour"><legend>How do you want to tour? <span class="req" aria-hidden="true">*</span></legend>
+<div class="opts"><label class="opt"><input type="radio" name="tour_type" value="Tour with Travis"> Tour with Travis</label>
+<label class="opt"><input type="radio" name="tour_type" value="Tour on my own"> Tour on my own</label></div></fieldset>
+<div class="q" id="t_name"><label for="f-yourname">Your name <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-yourname" name="yourname" maxlength="120" autocomplete="name"></div>
+<div class="q" id="t_phone"><label for="f-mobile">Mobile phone <span class="req" aria-hidden="true">*</span></label><input type="tel" id="f-mobile" name="mobile" maxlength="30" autocomplete="tel" inputmode="tel" placeholder="(214) 555-0100"></div>
+<div class="q" id="t_email"><label for="f-youremail">Email <span class="req" aria-hidden="true">*</span></label><input type="email" id="f-youremail" name="youremail" maxlength="120" autocomplete="email" placeholder="you@email.com"></div>
+<div class="q" id="t_msg"><label for="f-msg">Questions (optional)</label><textarea id="f-msg" name="msg" maxlength="400" rows="2" placeholder="Anything you want Travis to know?"></textarea></div>
+<div class="q" id="t_consent"><label class="consent-box"><input type="checkbox" name="contact_ok" id="f-contact_ok"><span>Travis Pugh, Broker may contact me by phone or email about this inquiry. Sending a message does not create a client relationship. See <a href="../privacy.html">Privacy &amp; Terms</a>. <span class="req" aria-hidden="true">*</span></span></label></div>
+</fieldset>
+<button type="button" class="qsubmit" id="qnext">Next: Questionnaire</button>
+<p class="qnote">To book by phone instead, call <a href="tel:+19454034434">(945) 403-4434</a>. Booking online takes two steps: the tour request, then a short questionnaire. You send both together at the end.</p>
+</section>
+<section id="step2" class="step" aria-labelledby="s2h" hidden>
+<h2 class="steph" id="s2h">Step 2 of 2: Questionnaire</h2>
+<p class="qintro">This helps Travis get ready for you. Every question is required, and “Not sure” is a fine answer where it applies.</p>
+<fieldset class="qsec"><legend>About you</legend>
+<div class="q" id="q1"><label for="f-name"><span class="num">1.</span>Full legal name of each person who’ll be buying <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-name" name="name" maxlength="200" ></div>
+<fieldset class="q" id="q2"><legend><span class="num">2.</span>Phone number and email <span class="req" aria-hidden="true">*</span></legend><div class="row2"><div><label for="f-phone">Phone number</label><input type="tel" id="f-phone" name="phone" maxlength="30" autocomplete="tel" inputmode="tel"></div><div><label for="f-email">Email</label><input type="email" id="f-email" name="email" maxlength="120" autocomplete="email"></div></div></fieldset>
+<div class="q" id="q3"><label for="f-address"><span class="num">3.</span>Current mailing address <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-address" name="address" maxlength="200" autocomplete="street-address"></div>
+<fieldset class="q" id="q4"><legend><span class="num">4.</span>Best way to reach you: call, text, or email? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="contact_pref" value="Call"> Call</label><label class="opt"><input type="radio" name="contact_pref" value="Text"> Text</label><label class="opt"><input type="radio" name="contact_pref" value="Email"> Email</label></div></fieldset>
+<div class="q" id="q5"><span class="qlabel"><span class="num">5.</span>May we text you? (yes or no)</span><label class="consent-box"><input type="checkbox" name="text_ok" id="f-text_ok" value="yes"><span id="q5-wording">Yes, Travis Pugh, Broker may text me about homes and my search at the phone number I entered above. Message frequency varies. Message and data rates may apply. Reply STOP to opt out anytime. Consent to texting is not required to work with Travis.</span></label><p class="help">Leave this box unchecked for no. See the <a href="https://travispugh20-ui.github.io/travispugh-broker-terms/sms-terms.html">SMS Terms</a> and <a href="../privacy.html">Privacy &amp; Terms</a>.</p></div>
+<div class="q" id="q6"><label for="f-heard"><span class="num">6.</span>How did you hear about us? <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-heard" name="heard" maxlength="150" ></div>
+</fieldset>
+<fieldset class="qsec"><legend>Working with an agent</legend>
+<fieldset class="q" id="q7"><legend><span class="num">7.</span>Have you signed a buyer agreement with another real estate agent? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="signed_other" value="Yes"> Yes</label><label class="opt"><input type="radio" name="signed_other" value="No"> No</label></div></fieldset>
+<fieldset class="q" id="q8"><legend><span class="num">8.</span>Have you toured any homes with another agent? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="toured" value="Yes"> Yes</label><label class="opt"><input type="radio" name="toured" value="No"> No</label></div></fieldset>
+</fieldset>
+<fieldset class="qsec"><legend>What you’re looking for</legend>
+<div class="q" id="q9"><label for="f-areas"><span class="num">9.</span>Which cities or areas are you considering? <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-areas" name="areas" maxlength="200" ></div>
+<div class="q" id="q10"><label for="f-price"><span class="num">10.</span>What price range are you comfortable with? <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-price" name="price" maxlength="100" ></div>
+<fieldset class="q" id="q11"><legend><span class="num">11.</span>What type of home: existing home, new build, or land? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="checkbox" name="home_type" value="Existing home"> Existing home</label><label class="opt"><input type="checkbox" name="home_type" value="New build"> New build</label><label class="opt"><input type="checkbox" name="home_type" value="Land"> Land</label></div><p class="help">Choose all that apply.</p></fieldset>
+<div class="q" id="q12"><label for="f-musthaves"><span class="num">12.</span>Must-haves (bedrooms, bathrooms, lot size, garage, commute, etc.) <span class="req" aria-hidden="true">*</span></label><textarea id="f-musthaves" name="musthaves" maxlength="400" rows="3"></textarea></div>
+<div class="q" id="q13"><label for="f-move"><span class="num">13.</span>When would you like to move? <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-move" name="move" maxlength="100" ></div>
+<fieldset class="q" id="q14"><legend><span class="num">14.</span>Do you currently rent or own? If you rent, when does your lease end? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="rent_own" value="Rent"> Rent</label><label class="opt"><input type="radio" name="rent_own" value="Own"> Own</label></div><div class="sub" id="lease_wrap" hidden><label for="f-lease_end">Lease end date (or “Not sure”)</label><input type="text" id="f-lease_end" name="lease_end" maxlength="80"></div></fieldset>
+<fieldset class="q" id="q15"><legend><span class="num">15.</span>Do you need to sell a home before buying? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="sell_first" value="Yes"> Yes</label><label class="opt"><input type="radio" name="sell_first" value="No"> No</label></div></fieldset>
+</fieldset>
+<fieldset class="qsec"><legend>Financing</legend>
+<fieldset class="q" id="q16"><legend><span class="num">16.</span>Will you pay cash or finance? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="cash_finance" value="Cash"> Cash</label><label class="opt"><input type="radio" name="cash_finance" value="Finance"> Finance</label></div></fieldset>
+<fieldset class="q" id="q17"><legend><span class="num">17.</span>Are you pre-approved? If yes, which lender? (Please attach your letter.) <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="preapproved" value="Yes"> Yes</label><label class="opt"><input type="radio" name="preapproved" value="No"> No</label></div><div class="sub" id="lender_wrap"><label for="f-lender">Which lender?</label><input type="text" id="f-lender" name="lender" maxlength="120"></div><p class="help">This form can’t take file attachments. If you are pre-approved, please email your letter to <a href="mailto:travispugh20@gmail.com">travispugh20@gmail.com</a> after you send this form.</p></fieldset>
+<fieldset class="q" id="q18"><legend><span class="num">18.</span>If not, would you like help getting pre-approved? <span class="req" aria-hidden="true">*</span></legend><div class="opts"><label class="opt"><input type="radio" name="preapp_help" value="Yes"> Yes</label><label class="opt"><input type="radio" name="preapp_help" value="No"> No</label><label class="opt"><input type="radio" name="preapp_help" value="Not sure"> Not sure</label></div><p class="help" id="q18_na" hidden>Not needed if you are already pre-approved.</p></fieldset>
+<div class="q" id="q19"><label for="f-down"><span class="num">19.</span>About how much are you planning to put down? <span class="req" aria-hidden="true">*</span></label><input type="text" id="f-down" name="down" maxlength="100"><label class="opt notsure"><input type="checkbox" name="down_unsure" id="f-down_unsure" value="Not sure"> Not sure</label></div>
+</fieldset>
+<div class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="company_fax" tabindex="-1" autocomplete="off"></label></div>
+<div class="navrow"><button type="button" class="qback" id="qback">Back to tour request</button><button type="submit" class="qsubmit" id="qsubmit">Send to Travis</button></div>
+<p class="qnote">Fields marked * are required. Your tour request and these answers are sent together. Sending them does not create a client relationship and nothing is booked until Travis confirms. See <a href="../privacy.html">Privacy &amp; Terms</a>.</p>
+</section>
+<div id="qstatus" class="qstatus" role="status" aria-live="polite"></div>
+</form>
+</main>
+<footer class="site"><div class="wrap">
+<p class="brand">Travis Pugh, Broker | TX Lic #463159-B</p>
+<p><a href="tel:+19454034434">(945) 403-4434</a></p>
+<p class="eho"><img src="../assets/eho.svg" width="36" height="36" alt=""> Equal Housing Opportunity</p>
+<p class="legal-links">
+<a href="https://travispugh20-ui.github.io/historymaker-forney/IABS_Travis_Pugh.pdf">Texas Real Estate Commission Information About Brokerage Services</a><br>
+<a href="https://travispugh20-ui.github.io/historymaker-forney/CPN_Travis_Pugh.pdf">Texas Real Estate Commission Consumer Protection Notice</a><br>
+<a href="../privacy.html">Privacy &amp; Terms</a></p>
+<p class="tiny">Housing is available without regard to race, color, religion, sex, disability, familial status, or national origin.</p>
+</div></footer>
+<div class="sticky-call"><a href="tel:+19454034434">Be Protected. Book with Travis Pugh.<br><small>Call (945) 403-4434</small></a></div>
+<script src="../assets/questionnaire.js"></script>
+</body>
+</html>
