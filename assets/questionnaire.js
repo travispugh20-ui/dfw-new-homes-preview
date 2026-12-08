@@ -15,7 +15,6 @@
 
   function val(n) { var f = form.elements[n]; return f ? String(f.value || "").trim() : ""; }
   function radio(n) { var r = form.querySelector('input[name="' + n + '"]:checked'); return r ? r.value : ""; }
-  function checks(n) { return Array.prototype.map.call(form.querySelectorAll('input[name="' + n + '"]:checked'), function (c) { return c.value; }); }
   function digits(s) { var d = String(s).replace(/\D/g, ""); if (d.length === 11 && d.charAt(0) === "1") d = d.slice(1); return d; }
   function validEmail(s) { return /^[a-z0-9._%+\-']+@[a-z0-9\-]+(\.[a-z0-9\-]+)*\.[a-z]{2,}$/i.test(s); }
 
@@ -54,7 +53,7 @@
 
   function validateStep2() {
     var c = new Checker(), i;
-    for (i = 1; i <= 19; i++) c.clear("q" + i);
+    for (i = 1; i <= 18; i++) c.clear("q" + i);
     var need = function (id, ok, msg) { if (!ok) c.bad(id, msg || "Please answer this question."); };
     need("q1", !!val("name"), "Please enter the full legal name of each buyer.");
     var pOk = digits(val("phone")).length === 10, eOk = validEmail(val("email"));
@@ -66,14 +65,13 @@
     need("q7", !!radio("signed_other")); need("q8", !!radio("toured"));
     need("q9", !!val("areas"), "Please answer this question. “Not sure” is fine.");
     need("q10", !!val("price"), "Please answer this question. “Not sure” is fine.");
-    need("q11", checks("home_type").length > 0, "Please choose at least one.");
-    need("q12", !!val("musthaves"), "Please answer this question. “None yet” is fine.");
-    need("q13", !!val("move"), "Please answer this question. “Not sure” is fine.");
-    need("q14", !!radio("rent_own") && (radio("rent_own") !== "Rent" || !!val("lease_end")), !radio("rent_own") ? "Please choose rent or own." : "Please add your lease end date, or “Not sure”.");
-    need("q15", !!radio("sell_first")); need("q16", !!radio("cash_finance"));
-    need("q17", !!radio("preapproved") && (radio("preapproved") !== "Yes" || !!val("lender")), !radio("preapproved") ? "Please choose yes or no." : "Please tell us which lender.");
-    if (radio("preapproved") !== "Yes") need("q18", !!radio("preapp_help"), "Please choose yes, no, or not sure.");
-    need("q19", !!val("down") || form.elements.down_unsure.checked, "Please answer this question, or check “Not sure”.");
+    need("q11", !!val("musthaves"), "Please answer this question. “None yet” is fine.");
+    need("q12", !!val("move"), "Please answer this question. “Not sure” is fine.");
+    need("q13", !!radio("rent_own") && (radio("rent_own") !== "Rent" || !!val("lease_end")), !radio("rent_own") ? "Please choose rent or own." : "Please add your lease end date, or “Not sure”.");
+    need("q14", !!radio("sell_first")); need("q15", !!radio("cash_finance"));
+    need("q16", !!radio("preapproved") && (radio("preapproved") !== "Yes" || !!val("lender")), !radio("preapproved") ? "Please choose yes or no." : "Please tell us which lender.");
+    if (radio("preapproved") !== "Yes") need("q17", !!radio("preapp_help"), "Please choose yes, no, or not sure.");
+    need("q18", !!val("down") || form.elements.down_unsure.checked, "Please answer this question, or check “Not sure”.");
     return c.finish();
   }
 
@@ -84,7 +82,7 @@
     var yes = radio("preapproved") === "Yes";
     document.getElementById("q18_na").hidden = !yes;
     form.querySelectorAll('input[name="preapp_help"]').forEach(function (r) { r.disabled = yes; if (yes) r.checked = false; });
-    document.getElementById("q18").classList.toggle("na", yes);
+    document.getElementById("q17").classList.toggle("na", yes); // old Q18 (pre-approved help) is now Q17
     var un = form.elements.down_unsure.checked; form.elements.down.disabled = un; if (un) form.elements.down.value = "";
   }
   form.addEventListener("change", sync); sync();
@@ -136,16 +134,15 @@
     t.push("What you are looking for");
     t.push(line("9. Cities or areas:", val("areas")));
     t.push(line("10. Price range:", val("price")));
-    t.push(line("11. Type of home:", checks("home_type").join(", ")));
-    t.push(line("12. Must-haves:", val("musthaves")));
-    t.push(line("13. Move timing:", val("move")));
-    t.push(line("14. Rent or own:", radio("rent_own")) + (radio("rent_own") === "Rent" ? " | " + line("Lease ends:", val("lease_end")) : ""));
-    t.push(line("15. Need to sell a home first:", radio("sell_first")));
+    t.push(line("11. Must-haves:", val("musthaves")));
+    t.push(line("12. Move timing:", val("move")));
+    t.push(line("13. Rent or own:", radio("rent_own")) + (radio("rent_own") === "Rent" ? " | " + line("Lease ends:", val("lease_end")) : ""));
+    t.push(line("14. Need to sell a home first:", radio("sell_first")));
     t.push("Financing");
-    t.push(line("16. Cash or finance:", radio("cash_finance")));
-    t.push(line("17. Pre-approved:", radio("preapproved")) + (radio("preapproved") === "Yes" ? " | " + line("Lender:", val("lender")) + " | Letter: not attached on this form (visitor asked to email it)." : ""));
-    t.push("18. Help getting pre-approved: " + (radio("preapproved") === "Yes" ? "N/A (already pre-approved)" : radio("preapp_help")));
-    t.push("19. Planned down payment: " + (form.elements.down_unsure.checked ? "Not sure" : val("down")));
+    t.push(line("15. Cash or finance:", radio("cash_finance")));
+    t.push(line("16. Pre-approved:", radio("preapproved")) + (radio("preapproved") === "Yes" ? " | " + line("Lender:", val("lender")) + " | Letter: not attached on this form (visitor asked to email it)." : ""));
+    t.push("17. Help getting pre-approved: " + (radio("preapproved") === "Yes" ? "N/A (already pre-approved)" : radio("preapp_help")));
+    t.push("18. Planned down payment: " + (form.elements.down_unsure.checked ? "Not sure" : val("down")));
     return {
       name: val("yourname"), phone: val("mobile"), email: val("youremail"),
       question: (val("msg") ? val("msg") + "\n" : "") + "Tour request with questionnaire. Text consent: " + (textYes ? "YES" : "NO") + ". Best way to reach: " + radio("contact_pref") + ". Full answers in the transcript below.",
